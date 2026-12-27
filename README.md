@@ -1,8 +1,8 @@
 # The Cat Who Definitely Didn't Touch the Sofa
 
-![make.fun](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)
-![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/funtoons/cat-sofa-innocent-20261227-v1/rank.svg)
-![reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/funtoons/cat-sofa-innocent-20261227-v1/reward.svg)
+[![make.fun](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/funtoons/cat-sofa-innocent-20261227-v1/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/funtoons/cat-sofa-innocent-20261227-v1/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 
 One 1024x1024 image, no text: an orange tabby with a crooked halo and huge
 upward innocent eyes sits primly beside a teal sofa. The sofa tells on it —
